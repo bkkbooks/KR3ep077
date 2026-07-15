@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep077/v1
 canonical_location: https://kanripo.org/bkk/KR3ep077/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 王九峰醫案（二）
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ep077_001.yaml, hash: 'sha256:c76950a8bf92e85678d995514069be459b4ad3ac86fd871d1ebe4d7dd72b4129'}
-  - {seq: 2, filename: KR3ep077_002.yaml, hash: 'sha256:9e5c34d92af9c68bcd918d532664be0bde20890e2dc98a923d2450b458445dce'}
-  - {seq: 3, filename: KR3ep077_003.yaml, hash: 'sha256:5d908c97ec02a866a5eb672c02fc85511c0aa3bbb3fb46102d59f85359015b1a'}
+  - {seq: 1, filename: KR3ep077_001.yaml, hash: 'sha256:2a1557676340ce533ee3dbd62cd4a878333198037efb06fda1fb025f5d0f0a47'}
+  - {seq: 2, filename: KR3ep077_002.yaml, hash: 'sha256:8efadc35d741e25cf4ca5fe982fccf832079d52afce5a0fd97b000fc73a81e37'}
+  - {seq: 3, filename: KR3ep077_003.yaml, hash: 'sha256:4413e13943388e2fe612ed28fc1ab12bab08e815b071ad3f0eb6abe32e240f39'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ep077_001.markers.yaml, hash: 'sha256:3cd5547f87736538a14a1e3bb2559fc2e3c4f52efc2c1d356bc4f64d7f4ffb1a'}
-  - {seq: 2, role: markers, filename: assets/KR3ep077_002.markers.yaml, hash: 'sha256:6117c641b94340ed8c6b2a65f4e2c3b10fb5e8e78b494284d9997e364538ca27'}
-  - {seq: 3, role: markers, filename: assets/KR3ep077_003.markers.yaml, hash: 'sha256:e00e726677180818881975a0d156c5b1c1ce65416b1033329aee61a91a651424'}
+  - {seq: 1, role: markers, filename: assets/KR3ep077_001.markers.yaml, hash: 'sha256:4cfaeec73bf0ffd1fb499dc270df52d3a0f6510457f058a95a82b02825029beb'}
+  - {seq: 2, role: markers, filename: assets/KR3ep077_002.markers.yaml, hash: 'sha256:f4d1ffab2d4fc8d41c21ff2dad511f3bae0dda481697b4427df176684d293696'}
+  - {seq: 3, role: markers, filename: assets/KR3ep077_003.markers.yaml, hash: 'sha256:e2e3a5d4f4670a676e81da51dfcdca396f98bd16d9778bfe0f9fe6d05c284167'}
 table_of_contents:
 - ref:
     seq: 1
@@ -575,4 +575,7 @@ table_of_contents:
   label: 胎產
   type: section
   level: 2
-hash: sha256:a94ce6dcd9c30ce24c49712772769c29b9737bf100edbd5eb019f8e9f4c17f84
+hash: sha256:3bfd42e29eef0e192f2c6b6af71cd9dd0712171f90cfe197fa3e2c9defcdbdea
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
